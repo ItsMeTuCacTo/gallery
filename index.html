@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Interactive Photo Gallery</h1>
+    <p class="subtitle">Move your mouse over (or tab through) any thumbnail below to preview it above.</p>
+  </header>
+
+  <main>
+    <div id="image">Hover over an image below to display here.</div>
+
+    <div class="preview-container">
+      <img class="preview"
+           src="images/photo1.jpg"
+           alt="Bacon is a cute yellow lab puppy"
+           tabindex="0"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/photo2.jpg"
+           alt="With My Boy"
+           tabindex="0"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/photo3.jpg"
+           alt="Young Puppy"
+           tabindex="0"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/photo4.jpg"
+           alt="Golden Retriever by the Lake"
+           tabindex="0"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/photo5.jpg"
+           alt="Playful Pup in the Garden"
+           tabindex="0"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/photo6.jpg"
+           alt="Sleepy Puppy on the Couch"
+           tabindex="0"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Interactive JavaScript Photo Gallery</p>
+  </footer>
+</body>
+</html>
